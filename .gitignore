@@ -1,0 +1,31 @@
+# Runtime logs & local user settings
+*.log
+ui-settings.json
+awake-recovery.json
+
+# Old backups & temporary test artifacts
+backup-v2.2-working/
+QueueTest.exe
+pipe-test-*
+probe-*
+queue-test*
+virtual-output-test.log
+apply-update.cmd
+restart-engine.cmd
+setup-obs.cmd
+setup-obs.ps1
+test-virtual-output.cmd
+
+# Heavy third-party runtime binaries (downloaded via scripts/setup-engine.ps1 or included in GitHub Releases)
+engine/obs/
+engine/obs.zip
+engine/scrcpy/
+engine/scrcpy.zip
+engine/ffmpeg/
+engine/ffmpeg.zip
+
+# Build outputs (can be rebuilt via scripts/build.ps1)
+*.pdb
+*.obj
+*.o
+FrameCam-v*.zip
